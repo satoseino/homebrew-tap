@@ -5,13 +5,13 @@
 class Gelato < Formula
   desc "Secret scanner for git repositories, compatible with tartufo config."
   homepage "https://github.com/satoseino/gelato"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/satoseino/gelato/releases/download/v0.2.0/gelato_0.2.0_darwin_amd64.tar.gz"
-      sha256 "e9f8945c0842051a5bf0497e6235f5e6a869c2e964d8049fbaad06f4a98fca97"
+      url "https://github.com/satoseino/gelato/releases/download/v0.2.1/gelato_0.2.1_darwin_amd64.tar.gz"
+      sha256 "ca9c1e2737adfb5b92da9ad75e5dfbafbebefe152cbaf79540a7c5416214f8f0"
 
       define_method(:install) do
         bin.install "gelato"
@@ -19,8 +19,8 @@ class Gelato < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/satoseino/gelato/releases/download/v0.2.0/gelato_0.2.0_darwin_arm64.tar.gz"
-      sha256 "f3f1839ddd416263af7441c606b6e3b7102809ce635a37f1ee69596e513b591c"
+      url "https://github.com/satoseino/gelato/releases/download/v0.2.1/gelato_0.2.1_darwin_arm64.tar.gz"
+      sha256 "4c308af312e021b882cf487cde587e9b29a5848758f87812cfddacc7d1260b37"
 
       define_method(:install) do
         bin.install "gelato"
@@ -31,16 +31,16 @@ class Gelato < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/satoseino/gelato/releases/download/v0.2.0/gelato_0.2.0_linux_amd64.tar.gz"
-      sha256 "9579d89b937bfd35fccff5ce679cd2e4addb512804de5faa6933b1c054a3c2fa"
+      url "https://github.com/satoseino/gelato/releases/download/v0.2.1/gelato_0.2.1_linux_amd64.tar.gz"
+      sha256 "f8a48b1cdc23213ad5a17d20c30d50111df7926185d57b9c606708df40bf9431"
       define_method(:install) do
         bin.install "gelato"
         prefix.install "THIRD_PARTY_LICENSES"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/satoseino/gelato/releases/download/v0.2.0/gelato_0.2.0_linux_arm64.tar.gz"
-      sha256 "15f9052e9c712c9f5b6c22b40dde3f6d24489fc97d1f38e50798b90d71e0565f"
+      url "https://github.com/satoseino/gelato/releases/download/v0.2.1/gelato_0.2.1_linux_arm64.tar.gz"
+      sha256 "9dcb471bb3e73b0a109fcda20066edb392f0d861dcbe7104bb2e97e902cf8aca"
       define_method(:install) do
         bin.install "gelato"
         prefix.install "THIRD_PARTY_LICENSES"
