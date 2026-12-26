@@ -5,13 +5,13 @@
 class CliToolkit < Formula
   desc "Personal CLIs: project scaffolding, AWS credential_process, Markdown preview, Markdown server."
   homepage "https://github.com/satoseino/cli-toolkit"
-  version "0.3.0"
+  version "0.4.0"
   license "Unlicense"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/satoseino/cli-toolkit/releases/download/v0.3.0/cli-toolkit_0.3.0_darwin_amd64.tar.gz"
-      sha256 "9d8a58bf3abcb7191f31c59d276c8924d33f064e0d8ac1078d853a8bb8cf4ae9"
+      url "https://github.com/satoseino/cli-toolkit/releases/download/v0.4.0/cli-toolkit_0.4.0_darwin_amd64.tar.gz"
+      sha256 "55daef3e1c2429e240d87c94ae163ffe179222f3451a511b76012d1a3e2170da"
 
       define_method(:install) do
         bin.install "toolkit"
@@ -25,8 +25,8 @@ class CliToolkit < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/satoseino/cli-toolkit/releases/download/v0.3.0/cli-toolkit_0.3.0_darwin_arm64.tar.gz"
-      sha256 "b1c1cbf96cb2919057bd638e8805c072da1331b6767a12b72bbfc9b174a3d27d"
+      url "https://github.com/satoseino/cli-toolkit/releases/download/v0.4.0/cli-toolkit_0.4.0_darwin_arm64.tar.gz"
+      sha256 "34dacfa7cc5ff7285388f089243bf945cb1c81637b40beb6c00b816c45364044"
 
       define_method(:install) do
         bin.install "toolkit"
@@ -43,8 +43,8 @@ class CliToolkit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/satoseino/cli-toolkit/releases/download/v0.3.0/cli-toolkit_0.3.0_linux_amd64.tar.gz"
-      sha256 "08577b89dd45a645502585c396949070ea9ec0f63798e27ee10a85354f46fb45"
+      url "https://github.com/satoseino/cli-toolkit/releases/download/v0.4.0/cli-toolkit_0.4.0_linux_amd64.tar.gz"
+      sha256 "83a46769989960c7c738a3bf33a36e4f22a2ab713845476e0a9db5446928fd9f"
       define_method(:install) do
         bin.install "toolkit"
         bin.install "toolkit-assume-role"
@@ -57,8 +57,8 @@ class CliToolkit < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/satoseino/cli-toolkit/releases/download/v0.3.0/cli-toolkit_0.3.0_linux_arm64.tar.gz"
-      sha256 "cb3553f2f0bc8b099d765f63c95f55bb6916120c6eb15c38de64da6180f88727"
+      url "https://github.com/satoseino/cli-toolkit/releases/download/v0.4.0/cli-toolkit_0.4.0_linux_arm64.tar.gz"
+      sha256 "955ef1d13c739b4d0eaf90d1390f4102c395c9a6bc129a93309413c1b12e458b"
       define_method(:install) do
         bin.install "toolkit"
         bin.install "toolkit-assume-role"
